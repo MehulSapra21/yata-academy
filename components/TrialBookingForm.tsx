@@ -37,22 +37,17 @@ const EXPERIENCE_LEVELS = [
 ];
 
 const SLOTS_BY_BATCH: Record<"Morning" | "Evening" | "Flexible", string[]> = {
-  Morning: [
-    "6:00 AM – 7:30 AM (Early Mixed Batch)",
-    "7:30 AM – 9:00 AM (Morning Academy & Cardio)",
-    "9:00 AM – 9:30 AM (1-on-1 / Evaluation Slot)",
-    "Saturday Morning (6:30 AM – 8:30 AM)",
-  ],
+  Morning: ["6:00 AM – 7:30 AM (Morning Mixed Batch)"],
   Evening: [
-    "4:00 PM – 5:30 PM (After-School Mixed Slot 1)",
-    "5:30 PM – 7:00 PM (Floodlit Mixed Slot 2)",
-    "7:00 PM – 8:30 PM (Night Club & Adult Batch)",
-    "Saturday Evening Match Play (4:30 PM – 7:00 PM)",
+    "4:00 PM – 5:00 PM (Evening Batch 1)",
+    "5:00 PM – 6:00 PM (Evening Batch 2)",
+    "6:00 PM – 7:00 PM (Evening Batch 3)",
+    "7:00 PM – 8:00 PM (Adults Only)",
   ],
   Flexible: [
-    "Any Available Morning Slot (6:00 – 9:30 AM)",
-    "Any Available Evening Slot (4:00 – 8:30 PM)",
-    "Weekend Evaluation (Saturday / Sunday)",
+    "Morning Batch (6:00 AM – 7:30 AM)",
+    "Evening Batch (4:00 PM – 7:00 PM)",
+    "Adults Only Evening (7:00 PM – 8:00 PM)",
   ],
 };
 
