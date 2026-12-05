@@ -1,24 +1,14 @@
-// NOTE: All fees, timings, and coach profiles below are structured placeholders.
-// Update these values with YATA's exact details anytime—the whole site updates automatically.
+// NOTE: All fees and coach profiles below are placeholders.
+// Update these values with YATA's exact numbers anytime—the whole site updates automatically.
 
-export type ProgramCategory =
-  | "Kids"
-  | "Juniors"
-  | "Adults"
-  | "High-Performance"
-  | "1-on-1";
-
-export interface AcademyProgram {
+export interface TrainingPlan {
   id: string;
   name: string;
-  category: ProgramCategory;
-  ageGroup: string;
-  level: string;
-  sessionsPerWeek: string;
-  sessionDuration: string;
+  frequency: string;
+  duration: string;
   batches: ("Morning" | "Evening")[];
-  monthlyFee: number; // INR
-  quarterlyFee: number; // INR (total for 3 months)
+  monthlyFee: number; // INR (placeholder)
+  quarterlyFee: number; // INR total for 3 months (placeholder)
   popular?: boolean;
   description: string;
   highlights: string[];
@@ -40,101 +30,70 @@ export interface CoachProfile {
   photoUrl?: string;
 }
 
-export const ACADEMY_PROGRAMS: AcademyProgram[] = [
+export const TRAINING_PLANS: TrainingPlan[] = [
   {
-    id: "mini-clay-stars",
-    name: "Mini Clay Stars",
-    category: "Kids",
-    ageGroup: "Ages 5 – 8",
-    level: "Beginner (Red / Orange Ball)",
-    sessionsPerWeek: "3 Days / Week",
-    sessionDuration: "60 Mins",
-    batches: ["Evening"],
+    id: "3-days-1hr",
+    name: "3 Days / Week",
+    frequency: "3 Days / Week",
+    duration: "1 Hour / Session",
+    batches: ["Morning", "Evening"],
     monthlyFee: 3500,
     quarterlyFee: 9500,
     description:
-      "Fun, coordination-first introduction to tennis using low-compression balls on modified red-clay courts.",
+      "Balanced red-clay training for school students, beginners, or working adults building consistent strokes.",
     highlights: [
-      "Hand-eye coordination & balance games",
-      "Basic forehand, backhand & underarm rally",
-      "Max 6 kids per coach",
+      "3 hours of on-court clay coaching weekly",
+      "Same fee for all ages (Kids, Juniors & Adults)",
+      "Max 6:1 player-to-coach ratio",
     ],
   },
   {
-    id: "junior-foundation",
-    name: "Junior Foundation",
-    category: "Juniors",
-    ageGroup: "Ages 9 – 14",
-    level: "Beginner to Intermediate",
-    sessionsPerWeek: "4 Days / Week",
-    sessionDuration: "75 Mins",
+    id: "3-days-2hr",
+    name: "3 Days / Week",
+    frequency: "3 Days / Week",
+    duration: "2 Hours / Session",
     batches: ["Morning", "Evening"],
-    monthlyFee: 5000,
-    quarterlyFee: 13500,
+    monthlyFee: 5500,
+    quarterlyFee: 15000,
+    description:
+      "Extended sessions combining technical stroke drilling, clay-court footwork, and live-ball point play.",
+    highlights: [
+      "6 hours of on-court clay coaching weekly",
+      "Extra time for rally drills & practice sets",
+      "Max 6:1 player-to-coach ratio",
+    ],
+  },
+  {
+    id: "6-days-1hr",
+    name: "6 Days / Week",
+    frequency: "6 Days / Week",
+    duration: "1 Hour / Session",
+    batches: ["Morning", "Evening"],
+    monthlyFee: 6000,
+    quarterlyFee: 16500,
     popular: true,
     description:
-      "Complete stroke mechanics, clay-court footwork, and consistent baseline rallying with guided point play.",
+      "Daily repetition on red clay to build sharp muscle memory, consistent topspin, and steady fitness.",
     highlights: [
-      "Topspin groundstrokes & reliable serve mechanics",
-      "Clay sliding & recovery footwork drills",
-      "Weekend supervised practice sets",
+      "6 hours of daily clay coaching (Mon – Sat)",
+      "Fastest way to lock in clean fundamentals",
+      "Max 6:1 player-to-coach ratio",
     ],
   },
   {
-    id: "high-performance-squad",
-    name: "High-Performance Squad",
-    category: "High-Performance",
-    ageGroup: "Ages 12 – 18",
-    level: "AITA / Tournament Players",
-    sessionsPerWeek: "6 Days / Week",
-    sessionDuration: "120 Mins",
+    id: "6-days-2hr",
+    name: "6 Days / Week",
+    frequency: "6 Days / Week",
+    duration: "2 Hours / Session",
     batches: ["Morning", "Evening"],
-    monthlyFee: 8500,
-    quarterlyFee: 23000,
+    monthlyFee: 9000,
+    quarterlyFee: 24500,
     description:
-      "Intensive tournament preparation combining live-ball tactical patterns, match play, and on-court conditioning.",
+      "Full academy commitment for serious players targeting rapid progression, match toughness, and tournaments.",
     highlights: [
-      "Match strategy & pattern-based point construction",
-      "Dedicated fitness, agility & injury prevention",
-      "Tournament travel planning & match analysis",
-    ],
-  },
-  {
-    id: "adult-club-fitness",
-    name: "Adult Club & Cardio",
-    category: "Adults",
-    ageGroup: "Ages 18+",
-    level: "Beginner to Intermediate",
-    sessionsPerWeek: "3 Days / Week",
-    sessionDuration: "60 Mins",
-    batches: ["Morning", "Evening"],
-    monthlyFee: 4500,
-    quarterlyFee: 12000,
-    description:
-      "High-energy clay-court sessions tailored for working professionals—sharpen technique while getting a full workout.",
-    highlights: [
-      "Flexible morning (6 AM) & post-work evening slots",
-      "Singles & doubles rally drills",
-      "Loaner racquets available for beginners",
-    ],
-  },
-  {
-    id: "private-1on1",
-    name: "Private 1-on-1 Coaching",
-    category: "1-on-1",
-    ageGroup: "All Ages",
-    level: "Customized",
-    sessionsPerWeek: "Flexible (12-Session Pack)",
-    sessionDuration: "60 Mins",
-    batches: ["Morning", "Evening"],
-    monthlyFee: 12000,
-    quarterlyFee: 33000,
-    description:
-      "Undivided attention from a senior YATA coach focused on specific technical fixes, serve tuning, or rapid progress.",
-    highlights: [
-      "Custom training plan & video stroke feedback",
-      "Flexible slot scheduling (Morning or Evening)",
-      "Ideal for fast-tracking beginners or match prep",
+      "12 hours of intensive clay training (Mon – Sat)",
+      "Tactical patterns, match play & conditioning",
+      "Max 6:1 player-to-coach ratio",
     ],
   },
 ];
@@ -148,7 +107,7 @@ export const ACADEMY_COACHES: CoachProfile[] = [
     experience: "14+ Years Coaching",
     certification: "ITF Level 2 • AITA Certified",
     specialties: ["Clay Tactics", "Junior Pathway", "Serve Mechanics"],
-    batchFocus: "Morning & Evening High-Performance",
+    batchFocus: "Morning & Evening Batches",
     shortBio:
       "Former national-circuit singles player specializing in long-term junior development and red-clay point construction.",
     fullBio:
@@ -167,11 +126,11 @@ export const ACADEMY_COACHES: CoachProfile[] = [
     experience: "8+ Years Coaching",
     certification: "AITA Level 4 • PTR Certified",
     specialties: ["Kids & Juniors", "Footwork", "Topspin Foundation"],
-    batchFocus: "Evening Foundation & Mini Stars",
+    batchFocus: "Evening Mixed Batches",
     shortBio:
-      "Energetic youth specialist focused on building rock-solid fundamentals and love for the game in players aged 5–14.",
+      "Energetic youth specialist focused on building rock-solid fundamentals and love for the game in rising players.",
     fullBio:
-      "Coach Ananya leads YATA's Mini Clay Stars and Junior Foundation groups. Known for her structured yet encouraging coaching style, she helps young players develop natural timing, clean grips, and confident match habits early on.",
+      "Coach Ananya leads YATA's foundational clay-court sessions. Known for her structured yet encouraging coaching style, she helps young players develop natural timing, clean grips, and confident match habits early on.",
     achievements: [
       "Former university team captain & state finalist",
       "Certified in Play+Stay red/orange/green ball progression",
@@ -186,21 +145,21 @@ export const ACADEMY_COACHES: CoachProfile[] = [
     experience: "7+ Years Coaching",
     certification: "ITF Level 1 • Sports Conditioning",
     specialties: ["Adult Beginners", "Doubles Play", "Agility & Cardio"],
-    batchFocus: "Morning Club & Evening Adults",
+    batchFocus: "Morning & 7 PM Adults Batch",
     shortBio:
-      "Combines practical stroke coaching with tennis-specific agility and endurance work for adults and tournament juniors.",
+      "Combines practical stroke coaching with tennis-specific agility and endurance work for adults and competitive players.",
     fullBio:
-      "Coach Rohan runs YATA's morning adult fitness batches and oversees agility conditioning for the competitive squad. He breaks down complex strokes into simple, repeatable cues so players feel immediate improvement.",
+      "Coach Rohan runs YATA's morning sessions and the dedicated 7:00 PM Adults Only batch, while overseeing agility conditioning. He breaks down complex strokes into simple, repeatable cues so players feel immediate improvement.",
     achievements: [
       "Certified athletic conditioning & mobility trainer",
       "Specialist in doubles positioning & net play",
-      "High-retention morning adult club coordinator",
+      "Leads the floodlit Adults Only evening batch",
     ],
   },
 ];
 
 export const FEE_NOTES = [
-  "One-time registration & kit fee: ₹1,000 (placeholder — editable in data/academy.ts)",
-  "10% sibling discount applicable on second child's monthly or quarterly enrollment",
-  "First trial evaluation session is completely free — loaner racquets provided on court",
+  "Uniform fee structure across all age groups — pick the days and duration that fit your schedule",
+  "One-time registration fee placeholder: ₹1,000 (editable anytime in data/academy.ts)",
+  "First on-court evaluation session is completely free — loaner racquets provided on court",
 ];
