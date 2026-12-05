@@ -8,7 +8,7 @@ export interface ScheduleSlot {
   title: string;
   format: string;
   note: string;
-  status: "Open" | "Limited" | "Adults Only" | "Match Play";
+  status: "Open" | "Limited" | "Adults Only";
 }
 
 export const DAYS_OF_WEEK: { key: DayKey; label: string }[] = [
@@ -21,16 +21,17 @@ export const DAYS_OF_WEEK: { key: DayKey; label: string }[] = [
   { key: "Sun", label: "Sunday" },
 ];
 
-const REGULAR_DAY_SLOTS: ScheduleSlot[] = [
-  {
-    id: "m1",
-    time: "6:00 AM – 7:30 AM",
-    period: "Morning",
-    title: "Morning Mixed Batch",
-    format: "All Levels • Max 6:1 Ratio",
-    note: "Freshly rolled red clay — stroke work, footwork & live-ball rallies",
-    status: "Open",
-  },
+const MORNING_ADULT_SLOT: ScheduleSlot = {
+  id: "m1",
+  time: "6:00 AM – 7:30 AM",
+  period: "Morning",
+  title: "Morning Adults Only Batch",
+  format: "Adults (18+) • Max 6:1 Ratio",
+  note: "Freshly rolled red clay (Tue – Sun) — stroke work, cardio drills & match play",
+  status: "Adults Only",
+};
+
+const EVENING_SLOTS: ScheduleSlot[] = [
   {
     id: "e1",
     time: "4:00 PM – 5:00 PM",
@@ -70,30 +71,14 @@ const REGULAR_DAY_SLOTS: ScheduleSlot[] = [
 ];
 
 export const WEEKLY_SCHEDULE: Record<DayKey, ScheduleSlot[]> = {
-  Mon: REGULAR_DAY_SLOTS,
-  Tue: REGULAR_DAY_SLOTS,
-  Wed: REGULAR_DAY_SLOTS,
-  Thu: REGULAR_DAY_SLOTS,
-  Fri: REGULAR_DAY_SLOTS,
-  Sat: REGULAR_DAY_SLOTS,
-  Sun: [
-    {
-      id: "sun-m1",
-      time: "6:00 AM – 7:30 AM",
-      period: "Morning",
-      title: "Sunday Open Clay Match Play",
-      format: "Academy Members • Singles & Doubles",
-      note: "Friendly competitive sets and tiebreaks across our red clay courts",
-      status: "Match Play",
-    },
-    {
-      id: "sun-e1",
-      time: "5:00 PM – 7:00 PM",
-      period: "Evening",
-      title: "Court Maintenance & Optional Private Slots",
-      format: "By Prior Booking Only",
-      note: "Check with coaches on WhatsApp for Sunday evening availability",
-      status: "Limited",
-    },
-  ],
+  // Monday: Evening batches only
+  Mon: EVENING_SLOTS,
+  // Tuesday – Saturday: Morning (Adults Only) + Evening batches
+  Tue: [MORNING_ADULT_SLOT, ...EVENING_SLOTS],
+  Wed: [MORNING_ADULT_SLOT, ...EVENING_SLOTS],
+  Thu: [MORNING_ADULT_SLOT, ...EVENING_SLOTS],
+  Fri: [MORNING_ADULT_SLOT, ...EVENING_SLOTS],
+  Sat: [MORNING_ADULT_SLOT, ...EVENING_SLOTS],
+  // Sunday: Morning (Adults Only) only
+  Sun: [MORNING_ADULT_SLOT],
 };

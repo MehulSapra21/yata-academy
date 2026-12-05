@@ -66,7 +66,7 @@ export default function Footer() {
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-clay-hover" />
                 <div>
                   <p className="font-medium text-chalk">Morning Sessions</p>
-                  <p>6:00 AM – 7:30 AM (Mon – Sun)</p>
+                  <p>6:00 AM – 7:30 AM (Tue – Sun • Adults Only)</p>
                 </div>
               </li>
               <li className="flex items-start gap-2.5">
