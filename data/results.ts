@@ -1,10 +1,12 @@
 // Update these placeholders with real YATA student results, reviews, and WhatsApp number.
 
 export const ACADEMY_WHATSAPP = {
-  // Format: country code + number, no "+" or spaces (e.g., 919811223344)
-  phoneNumber: "919800000000",
+  // Format: country code + number, no "+" or spaces
+  phoneNumber: "919212552334",
+  displayNumber: "+91 92125 52334",
+  contactName: "Coach Rohit Sardana",
   defaultMessage:
-    "Hi YATA! I'd like to know more about the clay-court batches, fees, and booking a free trial evaluation.",
+    "Hi Rohit Sir! I'd like to inquire about YATA red-clay tennis batches, fees, and booking a free trial evaluation.",
 };
 
 export interface TournamentHighlight {

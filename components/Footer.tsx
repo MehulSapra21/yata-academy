@@ -91,11 +91,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-clay-hover" />
-                <span>+91 98XXX XXXXX</span>
+                <span>+91 92125 52334</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-clay-hover" />
-                <span>admissions@yata-tennis.com</span>
+                <span>yata.sector132@gmail.com</span>
               </li>
             </ul>
           </div>
