@@ -98,65 +98,32 @@ export const TRAINING_PLANS: TrainingPlan[] = [
   },
 ];
 
-export const ACADEMY_COACHES: CoachProfile[] = [
-  {
-    id: "head-coach",
-    name: "Coach Vikram Mehta",
-    initials: "VM",
-    role: "Head Coach & Director",
-    experience: "14+ Years Coaching",
-    certification: "ITF Level 2 • AITA Certified",
-    specialties: ["Clay Tactics", "Junior Pathway", "Serve Mechanics"],
-    batchFocus: "Morning & Evening Batches",
-    shortBio:
-      "Former national-circuit singles player specializing in long-term junior development and red-clay point construction.",
-    fullBio:
-      "Coach Vikram founded YATA's structured red-clay curriculum to bridge the gap between recreational tennis and competitive AITA tournament play. His sessions emphasize clean biomechanics, calm decision-making under pressure, and sustainable footwork.",
-    achievements: [
-      "Mentored 15+ state and national-ranked junior players",
-      "14+ years full-time coaching on red clay & hard courts",
-      "Specializes in biomechanics and match temperament",
-    ],
-  },
-  {
-    id: "senior-junior-coach",
-    name: "Coach Ananya Rao",
-    initials: "AR",
-    role: "Senior Junior Development Coach",
-    experience: "8+ Years Coaching",
-    certification: "AITA Level 4 • PTR Certified",
-    specialties: ["Kids & Juniors", "Footwork", "Topspin Foundation"],
-    batchFocus: "Evening Mixed Batches",
-    shortBio:
-      "Energetic youth specialist focused on building rock-solid fundamentals and love for the game in rising players.",
-    fullBio:
-      "Coach Ananya leads YATA's foundational clay-court sessions. Known for her structured yet encouraging coaching style, she helps young players develop natural timing, clean grips, and confident match habits early on.",
-    achievements: [
-      "Former university team captain & state finalist",
-      "Certified in Play+Stay red/orange/green ball progression",
-      "Leads YATA's weekend junior ladder league",
-    ],
-  },
-  {
-    id: "fitness-adult-coach",
-    name: "Coach Rohan Verma",
-    initials: "RV",
-    role: "Adult Program & Conditioning Coach",
-    experience: "7+ Years Coaching",
-    certification: "ITF Level 1 • Sports Conditioning",
-    specialties: ["Adult Beginners", "Doubles Play", "Agility & Cardio"],
-    batchFocus: "Morning & 7 PM Adults Batch",
-    shortBio:
-      "Combines practical stroke coaching with tennis-specific agility and endurance work for adults and competitive players.",
-    fullBio:
-      "Coach Rohan runs YATA's morning sessions and the dedicated 7:00 PM Adults Only batch, while overseeing agility conditioning. He breaks down complex strokes into simple, repeatable cues so players feel immediate improvement.",
-    achievements: [
-      "Certified athletic conditioning & mobility trainer",
-      "Specialist in doubles positioning & net play",
-      "Leads the floodlit Adults Only evening batch",
-    ],
-  },
-];
+export const HEAD_COACH: CoachProfile = {
+  id: "rohit-sardana",
+  name: "Coach Rohit Sardana",
+  initials: "RS",
+  role: "Head Coach — YATA",
+  experience: "Nearly 20 Years of Coaching Experience",
+  // Update with exact ITF / AITA / NIS certification if applicable
+  certification: "Senior Tennis Coach • Red Clay & Junior Development",
+  specialties: [
+    "Red Clay Technique",
+    "Junior & School Pathway",
+    "Adult Coaching",
+    "Match Temperament",
+  ],
+  batchFocus: "Morning Adults (Tue–Sun) & Evening Batches (Mon–Sat)",
+  shortBio:
+    "With nearly two decades on court, Coach Rohit Sardana leads YATA with a hands-on, player-first approach—combining structured red-clay fundamentals with personal attention in every batch.",
+  fullBio:
+    "Known among players and parents as Rohit Sir, he brings almost 20 years of coaching experience across beginners, competitive school/junior players, and adult club athletes. His sessions focus on clean stroke mechanics, clay-court footwork, and building lasting confidence on court.",
+  achievements: [
+    "Nearly 20 years of dedicated tennis coaching experience",
+    "Hands-on leadership across YATA's morning adults and evening mixed batches",
+    "Recognized by parents and students for a calm, attentive, and professional coaching style",
+  ],
+  photoUrl: "/rohit-sardana.jpg",
+};
 
 export const FEE_NOTES = [
   "Uniform fee structure across all age groups — pick the days and duration that fit your schedule",
