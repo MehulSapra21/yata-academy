@@ -57,7 +57,7 @@ export const ACADEMY_PROGRAMS: AcademyProgram[] = [
     highlights: [
       "Hand-eye coordination & balance games",
       "Basic forehand, backhand & underarm rally",
-      "Max 4 kids per coach",
+      "Max 6 kids per coach",
     ],
   },
   {

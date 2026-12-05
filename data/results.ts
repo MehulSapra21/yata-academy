@@ -63,7 +63,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: "rev-1",
     quote:
-      "My son moved to YATA eight months ago and the difference in his footwork and patience on clay is night and day. The 4:1 ratio actually shows—coaches correct every grip and stance in real time.",
+      "My son moved to YATA eight months ago and the difference in his footwork and patience on clay is night and day. The 6:1 ratio actually shows—coaches correct every grip and stance in real time.",
     author: "Priya Deshmukh",
     relation: "Parent of U-12 Junior",
     batch: "Evening Junior Foundation",

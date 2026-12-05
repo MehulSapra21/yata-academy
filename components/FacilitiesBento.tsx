@@ -108,7 +108,7 @@ export default function FacilitiesBento() {
                     </svg>
 
                     <div className="absolute bottom-5 left-5 rounded-full bg-charcoal/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-chalk backdrop-blur-md">
-                      6:00 AM – 9:30 AM • Crisp Morning Air
+                      6:00 AM – 7:30 AM • Crisp Morning Air
                     </div>
                   </motion.div>
                 ) : (
@@ -150,7 +150,7 @@ export default function FacilitiesBento() {
                     </svg>
 
                     <div className="absolute bottom-5 left-5 rounded-full bg-charcoal/85 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-optic backdrop-blur-md">
-                      4:00 PM – 8:30 PM • Anti-Glare LED Floodlights
+                      4:00 PM – 8:00 PM • Anti-Glare LED Floodlights
                     </div>
                   </motion.div>
                 )}
@@ -247,7 +247,7 @@ export default function FacilitiesBento() {
                 Individual Attention
               </p>
               <h3 className="mt-2 font-display text-3xl font-bold uppercase text-chalk">
-                Capped 4:1 Player-to-Coach Ratio
+                Capped 6:1 Player-to-Coach Ratio
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-chalk-muted">
                 No crowded 12-kid lines. Every player gets high ball volume,

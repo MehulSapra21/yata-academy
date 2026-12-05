@@ -8,12 +8,12 @@ const quickStats = [
   {
     icon: Sun,
     label: "Morning Batches",
-    value: "6:00 – 9:30 AM",
+    value: "6:00 – 7:30 AM",
   },
   {
     icon: Moon,
     label: "Floodlit Evenings",
-    value: "4:00 – 8:30 PM",
+    value: "4:00 – 8:00 PM",
   },
   {
     icon: Award,
@@ -23,7 +23,7 @@ const quickStats = [
   {
     icon: Users,
     label: "Training Ratio",
-    value: "Max 4:1 Per Court",
+    value: "Max 6:1 Per Court",
   },
 ];
 

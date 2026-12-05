@@ -138,6 +138,8 @@ export default function WeeklySchedule() {
                           className={`rounded-full border px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider ${
                             slot.status === "Open"
                               ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-400"
+                              : slot.status === "Adults Only"
+                              ? "border-sky-400/40 bg-sky-400/10 text-sky-300"
                               : slot.status === "Match Play"
                               ? "border-optic/40 bg-optic/10 text-optic"
                               : "border-clay/50 bg-clay-soft text-clay-hover"
