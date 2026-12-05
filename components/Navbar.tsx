@@ -2,15 +2,15 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight, Lock } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
 const navLinks = [
-  { name: "Facilities", href: "#facilities" },
-  { name: "Programs & Fees", href: "#programs" },
-  { name: "Schedule", href: "#schedule" },
-  { name: "Coaches", href: "#coaches" },
-  { name: "Results", href: "#results" },
+  { name: "Facilities", href: "/#facilities" },
+  { name: "Programs & Fees", href: "/#programs" },
+  { name: "Schedule", href: "/#schedule" },
+  { name: "Head Coach", href: "/#coaches" },
+  { name: "Results", href: "/#results" },
 ];
 
 export default function Navbar() {
@@ -47,10 +47,18 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Desktop CTA */}
-        <div className="hidden items-center md:flex">
+        {/* Desktop CTAs */}
+        <div className="hidden items-center gap-3 md:flex">
           <Link
-            href="#book-trial"
+            href="/admin"
+            className="inline-flex items-center gap-1.5 rounded-full border border-charcoal-border bg-charcoal-light px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-chalk-muted transition hover:border-clay hover:text-chalk"
+          >
+            <Lock className="h-3.5 w-3.5 text-clay-hover" />
+            Login
+          </Link>
+
+          <Link
+            href="/#book-trial"
             className="inline-flex items-center gap-1.5 rounded-full bg-clay px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-chalk transition hover:bg-clay-hover"
           >
             Book Trial
@@ -94,9 +102,18 @@ export default function Navbar() {
                 </Link>
               ))}
 
-              <div className="mt-4 border-t border-charcoal-border pt-4">
+              <div className="mt-4 flex flex-col gap-2.5 border-t border-charcoal-border pt-4">
                 <Link
-                  href="#book-trial"
+                  href="/admin"
+                  onClick={() => setMobileOpen(false)}
+                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-charcoal-border bg-charcoal py-3 text-xs font-semibold uppercase tracking-wider text-chalk"
+                >
+                  <Lock className="h-3.5 w-3.5 text-clay-hover" />
+                  Admin Login
+                </Link>
+
+                <Link
+                  href="/#book-trial"
                   onClick={() => setMobileOpen(false)}
                   className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-clay py-3 text-xs font-semibold uppercase tracking-wider text-chalk"
                 >
