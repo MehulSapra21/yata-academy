@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Modern Clay Color Palette */
+  --color-charcoal: #121314;
+  --color-charcoal-light: #1c1e21;
+  --color-charcoal-border: #2a2d32;
+  --color-chalk: #f6f4f0;
+  --color-chalk-muted: #a8a49c;
+  --color-clay: #c85a32;
+  --color-clay-hover: #df6b42;
+  --color-clay-soft: #2e1b14;
+  --color-optic: #d4e830;
+
+  /* Typography */
+  --font-display: var(--font-display), sans-serif;
+  --font-sans: var(--font-sans), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-charcoal);
+  color: var(--color-chalk);
+  overflow-x: hidden;
+}
+
+/* Custom Marquee Animation (used in Part 2) */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
 }
